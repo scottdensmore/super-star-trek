@@ -1,5 +1,7 @@
 <div align="center">
 
+![Super Star Trek](docs/images/super-star-trek-hero.png)
+
 ```text
 ╔══════════════════════════════════════════════════════════════════════════════╗
 ║  ★  S T A R F L E E T   T A C T I C A L   C O M M A N D   T E R M I N A L  ★ ║
