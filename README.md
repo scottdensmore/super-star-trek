@@ -379,6 +379,19 @@ bash c/tests/golden.sh ./build/debug/c/sst
 
 ---
 
+## History
+
+Bob Leedom created Super Star Trek in 1974 on a Data General Nova 800 minicomputer at Westinghouse Electric, expanding Mike Mayfield and David H. Ahl's earlier Star Trek game with three-letter commands, named galaxy quadrants, and moving Klingon ships.
+
+David H. Ahl later featured Super Star Trek in BASIC Computer Games (1978), making it one of the most widely played early mainframe and microcomputer strategy games.
+
+### Sources
+
+- [Wikipedia — Star Trek (1971 video game)](https://en.wikipedia.org/wiki/Star_Trek_%281971_video_game%29)
+- [Wikipedia — BASIC Computer Games](https://en.wikipedia.org/wiki/BASIC_Computer_Games)
+
+---
+
 ## `>> LICENSE & HERITAGE`
 
 Released under **Public Domain / MIT** (see [`LICENSE`](LICENSE)).
